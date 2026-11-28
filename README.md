@@ -9,21 +9,14 @@
 
 ##  Table of Contents
 
-** [Overview](#overview)
-
-** [Course Architecture](#course-architecture)
-
-** [Daily Breakdown](#daily-breakdown)
-
-** [Projects & Implementations](#projects--implementations)
-
-** [Technology Stack](#technology-stack)
-
-** [Key Learnings](#key-learnings)
-
-** [Setup & Installation](#setup--installation)
-
-** [Resources](#resources)
+- [Overview](#-overview)
+- [Course Architecture](#-course-architecture)
+- [Daily Breakdown](#-daily-breakdown)
+- [Projects & Implementations](#-projects--implementations)
+- [Technology Stack](#-technology-stack)
+- [Key Learnings](#-key-learnings)
+- [Setup & Installation](#-setup--installation)
+- [Resources](#-resources)
 
 ##  Overview
 
