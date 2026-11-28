@@ -254,7 +254,7 @@ graph LR
 | 4 | Custom Model Fine-tuning | Domain-specific model adaptation | Vertex AI, Fine-tuning |
 | 4 | Search-Enhanced Generator | Real-time data integration | Google Search API |
 
-## 🛠️ Technology Stack
+## Technology Stack
 
 ### Core Technologies
 * **LLM**: Gemini 2.0 API
