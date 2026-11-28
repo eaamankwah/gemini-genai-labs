@@ -1,0 +1,8 @@
+google-generativeai>=0.3.0
+langchain>=0.1.0
+langgraph>=0.0.20
+keras>=3.0.0
+tensorflow>=2.14.0
+numpy>=1.24.0
+pandas>=2.0.0
+chromadb>=0.4.0
