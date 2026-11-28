@@ -1,4 +1,4 @@
-# 5-Day Gen AI Intensive Course with Google
+# Gemini Genai Labs
 
 [![Course](https://img.shields.io/badge/Course-Google%20%26%20Kaggle-4285F4?style=flat-square&logo=google)](https://www.kaggle.com/)
 [![Status](https://img.shields.io/badge/Status-Completed-success?style=flat-square)]()
@@ -69,7 +69,7 @@ graph TB
     style F fill:#FF6D00,color:#fff
 ```
 
-## 📚 Daily Breakdown
+## Daily Breakdown
 
 ### Day 1: Foundational Models & Prompt Engineering
 
@@ -240,7 +240,7 @@ graph LR
 
 **Key Technologies**: Vertex AI, MLOps Tools, AgentOps, CI/CD Pipelines
 
-## 💻 Projects & Implementations
+## Projects & Implementations
 
 ### Project Summary
 
@@ -276,7 +276,7 @@ pandas>=2.0.0
 chromadb>=0.4.0
 ```
 
-## 🎓 Key Learnings
+## Key Learnings
 
 ### Technical Skills Acquired
 
@@ -328,7 +328,7 @@ graph TB
     style H fill:#EA4335,color:#fff
 ```
 
-## 🚀 Setup & Installation
+## Setup & Installation
 
 ### Prerequisites
 ** Python 3.8 or higher
@@ -340,8 +340,8 @@ graph TB
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/eaamankwah/genai-intensive-course-with-google.git
-cd 5day-genai-intensive
+git clone https://github.com/eaamankwah/gemini-genai-labs.git
+cd gemini-genai-labs
 ```
 
 2. **Create virtual environment**
@@ -372,47 +372,36 @@ jupyter notebook
 # Navigate to the day-specific folder and open notebooks
 ```
 
-## 📂 Repository Structure
+## Repository Structure
 
 ```
-5day-genai-intensive/
-│
-├── day1-foundations/
-│   ├── prompting_fundamentals.ipynb
-│   ├── evaluation_structured_data.ipynb
-│   └── README.md
-│
-├── day2-embeddings/
-│   ├── rag_qa_system.ipynb
-│   ├── text_similarity.ipynb
-│   ├── neural_classifier.ipynb
-│   └── README.md
-│
-├── day3-agents/
-│   ├── database_chatbot.ipynb
-│   ├── langgraph_ordering_agent.ipynb
-│   └── README.md
-│
-├── day4-domain-specific/
-│   ├── model_finetuning.ipynb
-│   ├── search_integration.ipynb
-│   └── README.md
-│
-├── day5-mlops/
-│   ├── agent_starter_pack/
-│   └── README.md
-│
-├── resources/
-│   ├── whitepapers/
-│   └── case_studies/
-│
-├── .env.example
-├── requirements.txt
-├── LICENSE
-└── README.md
+gemini-genai-labs/
+├── docs/
+│   ├── 5-Day_GenAI_Intensive_Course_Guide.pdf   # Renamed to remove spaces & '_'
+│   ├── Day_0_Troubleshooting_and_FAQs.pdf
+│   └── How_to_Use_Notebooks.pdf
+├── notebooks/
+│   ├── day-1/
+│   │   ├── day-1-evaluation-and-structured-output.ipynb
+│   │   └── day-1-prompting.ipynb
+│   ├── day-2/
+│   │   ├── day-2-classifying-embeddings-with-keras.ipynb
+│   │   ├── day-2-document-q-a-with-rag.ipynb
+│   │   └── day-2-embeddings-and-similarity-scores.ipynb
+│   ├── day-3/
+│   │   ├── day-3-building-an-agent-with-langgraph.ipynb
+│   │   └── day-3-function-calling-with-the-gemini-api.ipynb
+│   └── day-4/
+│       ├── day-4-fine-tuning-a-custom-model.ipynb
+│       └── day-4-google-search-grounding.ipynb
+├── .env.example                                  # GOOGLE_API_KEY, KAGGLE_USERNAME, KAGGLE_KEY
+├── .gitignore                                    # Ignore .env, .DS_Store, .ipynb_checkpoints/, venv/
+├── LICENSE                                       # Already present ✓
+├── README.md                                     # Sync Repository Structure, clone URL, & fix bullet line breaks
+└── requirements.txt                              # google-generativeai, langgraph, langchain, keras, tensorflow, chromadb, pandas, numpy
 ```
 
-## 📖 Resources
+## Resources
 
 ### Official Course Materials
 ** [Course Registration](https://rsvp.withgoogle.com/events/google-ai-agents-intensive_2025)
