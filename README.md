@@ -24,12 +24,12 @@ This repository contains my complete work from Google's 5-Day Gen AI Intensive C
 
 ### Course Objectives
 
-** Master foundational concepts of Large Language Models (LLMs)
-** Implement advanced prompt engineering techniques
-** Build production-ready RAG (Retrieval-Augmented Generation) systems
-** Develop sophisticated AI agents with function calling
-** Create domain-specific LLM applications
-** Apply MLOps best practices for generative AI
+- Master foundational concepts of Large Language Models (LLMs)
+- Implement advanced prompt engineering techniques
+- Build production-ready RAG (Retrieval-Augmented Generation) systems
+- Develop sophisticated AI agents with function calling
+- Create domain-specific LLM applications
+- Apply MLOps best practices for generative AI
 
 ## Course Architecture
 
@@ -76,11 +76,11 @@ graph TB
 **Focus**: Understanding LLM evolution and mastering prompt engineering techniques
 
 **Topics Covered**:
-** Transformer architecture and attention mechanisms
-** Fine-tuning strategies and inference acceleration
-** Advanced prompt engineering patterns
-** LLM evaluation using autoraters
-** Structured output generation
+- Transformer architecture and attention mechanisms
+- Fine-tuning strategies and inference acceleration
+- Advanced prompt engineering patterns
+- LLM evaluation using autoraters
+- Structured output generation
 
 **Projects**:
 1. **Prompting Fundamentals Lab**
@@ -100,10 +100,10 @@ graph TB
 **Focus**: Leveraging embeddings for semantic search and classification
 
 **Topics Covered**:
-** Mathematical foundations of embeddings
-** Vector similarity metrics (cosine, euclidean, dot product)
-** Vector database architectures and indexing
-** Embedding evaluation techniques
+- Mathematical foundations of embeddings
+- Vector similarity metrics (cosine, euclidean, dot product)
+- Vector database architectures and indexing
+- Embedding evaluation techniques
 
 ```mermaid
 flowchart LR
@@ -143,11 +143,11 @@ flowchart LR
 **Focus**: Building autonomous AI agents with tool-use capabilities
 
 **Topics Covered**:
-** Agent architecture and planning strategies
-** Function calling and tool integration
-** LangGraph framework for agent orchestration
-** Multi-agent coordination patterns
-** Agent evaluation methodologies
+- Agent architecture and planning strategies
+- Function calling and tool integration
+- LangGraph framework for agent orchestration
+- Multi-agent coordination patterns
+- Agent evaluation methodologies
 
 ```mermaid
 stateDiagram-v2
@@ -331,10 +331,10 @@ graph TB
 ## Setup & Installation
 
 ### Prerequisites
-** Python 3.8 or higher
-** Kaggle account (phone verified)
-** Google AI Studio account with API key
-** Git
+- Python 3.8 or higher
+- Kaggle account (phone verified)
+- Google AI Studio account with API key
+- Git
 
 ### Installation Steps
 
@@ -404,28 +404,28 @@ gemini-genai-labs/
 ## Resources
 
 ### Official Course Materials
-** [Course Registration](https://rsvp.withgoogle.com/events/google-ai-agents-intensive_2025)
-** [Kaggle Notebooks](https://www.kaggle.com/)
-** [Google AI Studio](https://aistudio.google.com/)
-** [NotebookLM](https://notebooklm.google.com/)
+- [Course Registration](https://rsvp.withgoogle.com/events/google-ai-agents-intensive_2025)
+- [Kaggle Notebooks](https://www.kaggle.com/)
+- [Google AI Studio](https://aistudio.google.com/)
+- [NotebookLM](https://notebooklm.google.com/)
 
 ### Additional Learning
-** [Gemini API Documentation](https://ai.google.dev/)
-** [Vertex AI Documentation](https://cloud.google.com/vertex-ai/docs)
-** [LangGraph Documentation](https://python.langchain.com/docs/langgraph)
-** [Agent Starter Pack](https://goo.gle/agent-starter-pack)
+- [Gemini API Documentation](https://ai.google.dev/)
+- [Vertex AI Documentation](https://cloud.google.com/vertex-ai/docs)
+- [LangGraph Documentation](https://python.langchain.com/docs/langgraph)
+- [Agent Starter Pack](https://goo.gle/agent-starter-pack)
 
 ### Research Papers
-** Attention Is All You Need (Transformers)
-** Retrieval-Augmented Generation for Knowledge-Intensive Tasks
-** ReAct: Synergizing Reasoning and Acting in Language Models
+- Attention Is All You Need (Transformers)
+- Retrieval-Augmented Generation for Knowledge-Intensive Tasks
+- ReAct: Synergizing Reasoning and Acting in Language Models
 
 ## Contributing
 
 While this is a personal learning repository, suggestions and discussions are welcome! Feel free to:
-** Open issues for questions or clarifications
-** Submit pull requests for improvements
-** Share your own implementations and learnings
+- Open issues for questions or clarifications
+- Submit pull requests for improvements
+- Share your own implementations and learnings
 
 ## License
 
