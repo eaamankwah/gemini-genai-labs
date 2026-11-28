@@ -7,10 +7,10 @@
 
 > A comprehensive deep-dive into Generative AI fundamentals, from foundational LLMs to production-ready MLOps practices. This repository documents my journey through Google's intensive 5-day course, featuring hands-on projects with Gemini 2.0 API, vector databases, AI agents, and more.
 
-##  Table of Contents
+## Table of Contents
 
-- [Overview](#-overview)
-- [Course Architecture](#-course-architecture)
+- [Overview](#overview)
+- [Course Architecture](#course-architecture)
 - [Daily Breakdown](#-daily-breakdown)
 - [Projects & Implementations](#-projects--implementations)
 - [Technology Stack](#-technology-stack)
